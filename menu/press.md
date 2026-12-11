@@ -4,6 +4,8 @@ title: ''
 ---
 
 ## 2026
+Thousands urge France to lift ban on deported Swedish academic. *Times Higher Education* 8<sup>th</sup> December, 2026 [[Link](https://www.timeshighereducation.com/news/thousands-urge-france-lift-ban-deported-swedish-academic)] <br>
+
 Is artificial intelligence a threat or solution to climate change? *LSE Business Review*, 10<sup>th</sup> November, 2026 [[Link](https://blogs.lse.ac.uk/businessreview/2026/11/10/cop31-is-artificial-intelligence-a-threat-or-solution-to-climate-change)] <br>
 
 Judge scientists' climate advocacy on its wider impacts, not only its risks. *LSE Impact*, 9<sup>th</sup> November, 2026 [[Link](https://blogs.lse.ac.uk/impactofsocialsciences/2026/11/09/judge-scientists-climate-advocacy-on-its-wider-impacts-not-only-its-risks)] <br>

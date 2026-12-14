@@ -4,6 +4,8 @@ title: ''
 ---
 
 ## 2026
+Andreas Malm entry ban is a serious attack on academic freedom. We must resist it. *The Guardian*, 14<sup>th</sup> December, 2026 [[Link](https://www.theguardian.com/world/2026/dec/14/andreas-malm-entry-ban-is-a-serious-attack-on-academic-freedom-we-must-resist-it)] <br>
+
 Thousands urge France to lift ban on deported Swedish academic. *Times Higher Education*, 8<sup>th</sup> December, 2026 [[Link](https://www.timeshighereducation.com/news/thousands-urge-france-lift-ban-deported-swedish-academic)] <br>
 
 Is artificial intelligence a threat or solution to climate change? *LSE Business Review*, 10<sup>th</sup> November, 2026 [[Link](https://blogs.lse.ac.uk/businessreview/2026/11/10/cop31-is-artificial-intelligence-a-threat-or-solution-to-climate-change)] <br>
